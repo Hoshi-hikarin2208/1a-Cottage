@@ -36,7 +36,7 @@ Every gift contains a personal message and an original poem dedicated to someone
 - Read messages left by other visitors
 - Persistent message storage across devices
 - Automatic message updates
-- No additional account registration required
+- No account registration required
 
 ### Responsive Design
 
@@ -90,7 +90,7 @@ Clone or download this repository and open the project directory.
 
 Create a project at [Supabase](https://supabase.com/).
 
-Open the SQL Editor and execute the contents of `setup.sql`.
+Open the SQL Editor and run the contents of `setup.sql`.
 
 Update `config.js` with your project credentials.
 
@@ -111,7 +111,7 @@ Only use a Supabase publishable key for client-side configuration. Never expose 
 4. Choose the main branch and root directory.
 5. Save the configuration.
 
-No additional build tools or package installation are required.
+No build tools or package installation is required.
 
 ## Privacy and Security
 
